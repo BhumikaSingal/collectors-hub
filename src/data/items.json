@@ -1,0 +1,38 @@
+[
+  {
+    "id": "item-1",
+    "title": "Vintage Camera",
+    "category": "Cameras",
+    "condition": "Good",
+    "price": 120.0,
+    "seller": { "id": "seller-1", "name": "Alice", "location": "San Francisco" },
+    "location": "San Francisco",
+    "images": ["/assets/hero.png"],
+    "description": "A well-kept vintage camera, great for collectors.",
+    "createdAt": "2026-07-01T12:00:00.000Z"
+  },
+  {
+    "id": "item-2",
+    "title": "Rare Comic #27",
+    "category": "Comics",
+    "condition": "Like New",
+    "price": 350.0,
+    "seller": { "id": "seller-2", "name": "Bob", "location": "New York" },
+    "location": "New York",
+    "images": [],
+    "description": "First edition comic in excellent condition.",
+    "createdAt": "2026-07-05T09:30:00.000Z"
+  },
+  {
+    "id": "item-3",
+    "title": "Antique Stamp",
+    "category": "Stamps",
+    "condition": "Fair",
+    "price": 45.0,
+    "seller": { "id": "seller-3", "name": "Carol", "location": "London" },
+    "location": "London",
+    "images": [],
+    "description": "A rare stamp from the early 1900s.",
+    "createdAt": "2026-06-20T08:15:00.000Z"
+  }
+]

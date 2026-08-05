@@ -1,0 +1,22 @@
+[
+  {
+    "id": "post-1",
+    "user": { "id": "u1", "name": "Dani", "avatar": "" },
+    "image": "/assets/hero.png",
+    "caption": "Just added this vintage camera to my collection!",
+    "likes": 12,
+    "comments": 3,
+    "category": "Cameras",
+    "createdAt": "2026-08-01T10:00:00.000Z"
+  },
+  {
+    "id": "post-2",
+    "user": { "id": "u2", "name": "Eli", "avatar": "" },
+    "image": "",
+    "caption": "Scored a rare comic today.",
+    "likes": 5,
+    "comments": 1,
+    "category": "Comics",
+    "createdAt": "2026-07-28T14:30:00.000Z"
+  }
+]
